@@ -1,0 +1,39 @@
+# .htaccess para Hostinger: va en la carpeta pública del dominio o subdominio de la Bóveda.
+# Reemplaza DOMINIO_BOVEDA por el dominio real (ver DESPLIEGUE.md, paso 5):
+#   sed -i 's/DOMINIO_BOVEDA/boveda.empresa.cl/g' .htaccess
+
+Options -Indexes -MultiViews
+
+# Nunca servir archivos ocultos (.env, .git, .htaccess, .user.ini...)
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Quien entre por otro host (p. ej. empresa.cl/boveda/) va a la portada del dominio de la Bóveda
+    RewriteCond %{HTTP_HOST} !^DOMINIO_BOVEDA$ [NC]
+    RewriteRule ^ https://DOMINIO_BOVEDA/ [R=301,L]
+
+    # HTTPS obligatorio
+    RewriteCond %{HTTPS} off
+    RewriteRule ^ https://DOMINIO_BOVEDA%{REQUEST_URI} [R=301,L]
+
+    # Encabezado Authorization (lo usa la app sin conexión para sincronizar)
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    RewriteCond %{HTTP:x-xsrf-token} .
+    RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
+
+    # Quitar barra final
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+    # Todo lo demás pasa por Laravel
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>

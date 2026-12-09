@@ -1,0 +1,318 @@
+{
+  "_ayuda-render-BeZKbCZc.js": {
+    "file": "assets/ayuda-render-BeZKbCZc.js",
+    "name": "ayuda-render"
+  },
+  "_calendar-crypto-BVRW-7Td.js": {
+    "file": "assets/calendar-crypto-BVRW-7Td.js",
+    "name": "calendar-crypto",
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js"
+    ]
+  },
+  "_http-DDGdByPv.js": {
+    "file": "assets/http-DDGdByPv.js",
+    "name": "http"
+  },
+  "_lists-crypto-CuUmMG4R.js": {
+    "file": "assets/lists-crypto-CuUmMG4R.js",
+    "name": "lists-crypto",
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js"
+    ]
+  },
+  "_pdf-DPIBo67f.js": {
+    "file": "assets/pdf-DPIBo67f.js",
+    "name": "pdf"
+  },
+  "_personas-CNuqoMJr.js": {
+    "file": "assets/personas-CNuqoMJr.js",
+    "name": "personas"
+  },
+  "_preload-helper-D7fLVXdm.js": {
+    "file": "assets/preload-helper-D7fLVXdm.js",
+    "name": "preload-helper"
+  },
+  "_session-keys-O19o_9lO.js": {
+    "file": "assets/session-keys-O19o_9lO.js",
+    "name": "session-keys",
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js"
+    ]
+  },
+  "_ui-C6gWS2H9.js": {
+    "file": "assets/ui-C6gWS2H9.js",
+    "name": "ui"
+  },
+  "_vault-crypto-roTLG4Uk.js": {
+    "file": "assets/vault-crypto-roTLG4Uk.js",
+    "name": "vault-crypto"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-400-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-mono-latin-400-normal-Cmjm2dBj.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-400-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-mono-latin-400-normal-CmMGer93.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-ext-400-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-mono-latin-ext-400-normal-ITMuFrSK.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-ext-400-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-mono-latin-ext-400-normal-CpVFOiMk.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-400-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-next-latin-400-normal-DPp7N0cD.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-400-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-next-latin-400-normal-FfmJh7DR.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-600-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-next-latin-600-normal-BhgCag5w.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-600-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-next-latin-600-normal-BBuhw47K.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-next-latin-700-normal-C2qZD_Q9.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-next-latin-700-normal-Dpiyiu63.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-400-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-next-latin-ext-400-normal-qxMiU51n.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-400-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-next-latin-ext-400-normal-BalHKn7d.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-600-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-next-latin-ext-600-normal-BBAQIogt.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-600-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-600-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-next-latin-ext-600-normal-kZZEtAc7.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-600-normal.woff2"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-700-normal.woff": {
+    "file": "assets/atkinson-hyperlegible-next-latin-ext-700-normal-292QVhS1.woff",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-700-normal.woff"
+  },
+  "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-700-normal.woff2": {
+    "file": "assets/atkinson-hyperlegible-next-latin-ext-700-normal-CBw-mJf_.woff2",
+    "src": "node_modules/@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-700-normal.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-vImOEf-Z.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/atkinson-hyperlegible-next-latin-ext-400-normal-BalHKn7d.woff2",
+      "assets/atkinson-hyperlegible-next-latin-ext-400-normal-qxMiU51n.woff",
+      "assets/atkinson-hyperlegible-next-latin-400-normal-FfmJh7DR.woff2",
+      "assets/atkinson-hyperlegible-next-latin-400-normal-DPp7N0cD.woff",
+      "assets/atkinson-hyperlegible-next-latin-ext-600-normal-kZZEtAc7.woff2",
+      "assets/atkinson-hyperlegible-next-latin-ext-600-normal-BBAQIogt.woff",
+      "assets/atkinson-hyperlegible-next-latin-600-normal-BBuhw47K.woff2",
+      "assets/atkinson-hyperlegible-next-latin-600-normal-BhgCag5w.woff",
+      "assets/atkinson-hyperlegible-next-latin-ext-700-normal-CBw-mJf_.woff2",
+      "assets/atkinson-hyperlegible-next-latin-ext-700-normal-292QVhS1.woff",
+      "assets/atkinson-hyperlegible-next-latin-700-normal-Dpiyiu63.woff2",
+      "assets/atkinson-hyperlegible-next-latin-700-normal-C2qZD_Q9.woff",
+      "assets/atkinson-hyperlegible-mono-latin-ext-400-normal-CpVFOiMk.woff2",
+      "assets/atkinson-hyperlegible-mono-latin-ext-400-normal-ITMuFrSK.woff",
+      "assets/atkinson-hyperlegible-mono-latin-400-normal-CmMGer93.woff2",
+      "assets/atkinson-hyperlegible-mono-latin-400-normal-Cmjm2dBj.woff"
+    ]
+  },
+  "resources/js/ayuda-widget.js": {
+    "file": "assets/ayuda-widget-C-KUimyf.js",
+    "name": "ayuda-widget",
+    "src": "resources/js/ayuda-widget.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_http-DDGdByPv.js",
+      "_ayuda-render-BeZKbCZc.js"
+    ]
+  },
+  "resources/js/data/xlsx.js": {
+    "file": "assets/xlsx-B0FctLes.js",
+    "name": "xlsx",
+    "src": "resources/js/data/xlsx.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/pages/activar.js": {
+    "file": "assets/activar-M57K9SJR.js",
+    "name": "activar",
+    "src": "resources/js/pages/activar.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js"
+    ]
+  },
+  "resources/js/pages/admin.js": {
+    "file": "assets/admin-X4VxkzDu.js",
+    "name": "admin",
+    "src": "resources/js/pages/admin.js",
+    "isEntry": true,
+    "imports": [
+      "_session-keys-O19o_9lO.js"
+    ]
+  },
+  "resources/js/pages/boveda.js": {
+    "file": "assets/boveda-C1O5QySq.js",
+    "name": "boveda",
+    "src": "resources/js/pages/boveda.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js"
+    ]
+  },
+  "resources/js/pages/calendario.js": {
+    "file": "assets/calendario-edZq0mbx.js",
+    "name": "calendario",
+    "src": "resources/js/pages/calendario.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_preload-helper-D7fLVXdm.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js",
+      "_pdf-DPIBo67f.js",
+      "_calendar-crypto-BVRW-7Td.js"
+    ]
+  },
+  "resources/js/pages/chatbot.js": {
+    "file": "assets/chatbot-CUNk9hrW.js",
+    "name": "chatbot",
+    "src": "resources/js/pages/chatbot.js",
+    "isEntry": true,
+    "imports": [
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js",
+      "_ayuda-render-BeZKbCZc.js"
+    ]
+  },
+  "resources/js/pages/formulario.js": {
+    "file": "assets/formulario-D7gFfyX9.js",
+    "name": "formulario",
+    "src": "resources/js/pages/formulario.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_ui-C6gWS2H9.js"
+    ]
+  },
+  "resources/js/pages/listas.js": {
+    "file": "assets/listas-CR7J1QHs.js",
+    "name": "listas",
+    "src": "resources/js/pages/listas.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_preload-helper-D7fLVXdm.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js",
+      "_lists-crypto-CuUmMG4R.js",
+      "_personas-CNuqoMJr.js",
+      "_pdf-DPIBo67f.js"
+    ],
+    "dynamicImports": [
+      "resources/js/data/xlsx.js"
+    ]
+  },
+  "resources/js/pages/login.js": {
+    "file": "assets/login-BYzKgaPU.js",
+    "name": "login",
+    "src": "resources/js/pages/login.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js"
+    ]
+  },
+  "resources/js/pages/mercado.js": {
+    "file": "assets/mercado-yjPKzDzf.js",
+    "name": "mercado",
+    "src": "resources/js/pages/mercado.js",
+    "isEntry": true
+  },
+  "resources/js/pages/perfil.js": {
+    "file": "assets/perfil-Bv4UUwz0.js",
+    "name": "perfil",
+    "src": "resources/js/pages/perfil.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js",
+      "_lists-crypto-CuUmMG4R.js"
+    ]
+  },
+  "resources/js/pages/recuperar.js": {
+    "file": "assets/recuperar-CNcLEqb9.js",
+    "name": "recuperar",
+    "src": "resources/js/pages/recuperar.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js"
+    ]
+  },
+  "resources/js/pages/ventas.js": {
+    "file": "assets/ventas-DWzck4Tf.js",
+    "name": "ventas",
+    "src": "resources/js/pages/ventas.js",
+    "isEntry": true,
+    "imports": [
+      "_vault-crypto-roTLG4Uk.js",
+      "_session-keys-O19o_9lO.js",
+      "_http-DDGdByPv.js",
+      "_ui-C6gWS2H9.js",
+      "_lists-crypto-CuUmMG4R.js",
+      "_personas-CNuqoMJr.js",
+      "_pdf-DPIBo67f.js",
+      "_calendar-crypto-BVRW-7Td.js"
+    ]
+  },
+  "resources/js/shell.js": {
+    "file": "assets/shell-D79qq1sr.js",
+    "name": "shell",
+    "src": "resources/js/shell.js",
+    "isEntry": true,
+    "imports": [
+      "_session-keys-O19o_9lO.js",
+      "_preload-helper-D7fLVXdm.js"
+    ],
+    "dynamicImports": [
+      "resources/js/ayuda-widget.js"
+    ]
+  }
+}

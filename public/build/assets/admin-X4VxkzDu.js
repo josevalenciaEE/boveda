@@ -1,0 +1,1 @@
+import{t as e}from"./session-keys-O19o_9lO.js";document.querySelectorAll(`form[data-confirm]`).forEach(e=>{e.addEventListener(`submit`,t=>{window.confirm(e.dataset.confirm)||t.preventDefault()})}),document.querySelector(`[data-logout]`)?.addEventListener(`submit`,()=>e());

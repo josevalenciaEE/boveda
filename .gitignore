@@ -1,0 +1,12 @@
+# Secretos y datos locales: nunca al repositorio
+.env
+.env.*
+!.env.example
+/vendor/
+/node_modules/
+/public/hot
+# public/build va incluido: es la interfaz compilada que usa el instalador (scripts/instalar-servidor.sh)
+/storage/*.key
+*.log
+.DS_Store
+Thumbs.db
