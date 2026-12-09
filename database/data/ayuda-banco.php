@@ -1123,4 +1123,19 @@ La operación queda registrada en Auditoría y se le notifica a la persona.',
         'perfiles' => ['todos'],
         'modulo' => null,
     ],
+    [
+        'clave' => 'listas-academia',
+        'categoria' => 'Bases de datos',
+        'titulo' => '¿Qué son las bases «Academia · …» y cómo se actualizan?',
+        'variantes' => ['bases de la academia', 'datos de la academia', 'docentes de la academia', 'incorporando datos de la academia', 'certificados de la academia'],
+        'respuesta' => 'Son las fichas de la **Academia Efecto Educativo**: Docentes, Cursos, Logros y certificados, y Colegios. La Academia envía los cambios cada hora; llegan cifrados y se incorporan cuando la persona responsable abre [Bases de datos](/bases-de-datos) (verás "Incorporando datos de la Academia…").
+
+- No se duplican filas: cada cuenta, curso o certificado se actualiza en su lugar.
+- Puedes agregar comentarios y etiquetas: se conservan en las actualizaciones.
+- Si una cuenta se elimina en la Academia, sus filas se eliminan aquí.
+
+La responsable se define con `php artisan academia:conexion --responsable=correo` (lo hace el administrador del servidor).',
+        'perfiles' => ['admin'],
+        'modulo' => 'listas',
+    ],
 ];

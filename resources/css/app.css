@@ -1132,3 +1132,8 @@ main.baja { max-width: 32rem; margin: 10vh auto; padding: 0 1rem; }
 .ayuda-preview { line-height: 1.5; }
 .file-btn { cursor: pointer; }
 #chatbot .row .grow { flex: 1; }
+
+/* Academia: aviso de cambios incorporados (pages/listas.js) */
+.academia-note { margin: .5rem 0 1rem; }
+.academia-note[data-kind="ok"] { background: color-mix(in srgb, var(--ok) 12%, var(--surface)); color: var(--ink); border-left: 4px solid var(--ok); }
+.academia-note[data-kind="warn"] { background: color-mix(in srgb, var(--focus) 16%, var(--surface)); color: var(--ink); border-left: 4px solid var(--focus); }

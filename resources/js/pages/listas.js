@@ -9,6 +9,7 @@ import { formatRut, isValidRut, cleanRut } from '../data/rut.js';
 import { buildPdf } from '../data/pdf.js';
 import { buildDocPdf } from '../data/certificado.js';
 import { criteriaFrom, excludedBy, kindLabel, matchRecord } from '../data/personas.js';
+import { incorporarAcademia, resumenAcademia } from '../data/academia.js';
 
 /*
  * Bases de datos internas. Todo se descifra y cifra en este navegador:
@@ -1638,6 +1639,33 @@ async function showUnlocked() {
     await loadRequests();
     S.ready = true;
     await route();
+    if (cfg.academia) await academia();
+}
+
+/* ───────── Academia Efecto Educativo: cambios recibidos (solo la responsable) ───────── */
+
+async function academia() {
+    const note = $('[data-academia-note]');
+    const mostrar = (texto, tipo = 'info') => {
+        note.textContent = texto;
+        note.dataset.kind = tipo;
+        note.hidden = !texto;
+    };
+    try {
+        const r = await incorporarAcademia({
+            api, C, L, S, cfg,
+            recargarListas: loadLists,
+            avance: (t) => mostrar(t),
+        });
+        const texto = resumenAcademia(r);
+        mostrar(texto, r.fallidos || r.sinLlave ? 'warn' : 'ok');
+        if (r.incorporados) {
+            await reloadCurrent();
+            toast(texto);
+        }
+    } catch (err) {
+        mostrar(`No se pudieron incorporar los cambios de la Academia: ${err.message}. Se reintentará la próxima vez que abras Bases de datos.`, 'warn');
+    }
 }
 
 lockedForm.addEventListener('submit', async (e) => {

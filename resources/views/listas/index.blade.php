@@ -40,6 +40,7 @@
             <p class="row" data-search-content-row hidden>
                 <button type="button" class="btn small secondary" data-action="search-content"><svg class="i"><use href="#i-search"/></svg><span data-search-content-label>Buscar dentro de los registros</span></button>
             </p>
+            <p class="note academia-note" data-academia-note role="status" aria-live="polite" hidden></p>
             <p class="count" data-lists-count></p>
             <div class="vault-table-wrap" data-lists-table>
                 <table class="vault lists">

@@ -36,6 +36,11 @@ class DataListController extends Controller
             'max_records' => DataList::MAX_RECORDS,
             'batch' => self::BATCH,
             'solicitudes_url' => route('solicitudes.index'),
+            // Integración con la Academia: solo la responsable recibe e incorpora sus cambios
+            'academia' => \App\Http\Controllers\AcademiaController::responsable()?->id === request()->user()->id ? [
+                'pendientes_url' => route('academia.pendientes'),
+                'procesados_url' => route('academia.procesados'),
+            ] : null,
             'user_id' => request()->user()->id,
             'user_name' => request()->user()->name,
             'is_admin' => (bool) request()->user()->is_admin,
@@ -151,7 +156,7 @@ class DataListController extends Controller
             'records' => ['required', 'array', 'min:1', 'max:'.self::BATCH],
             'records.*.uuid' => ['required', 'uuid'],
             'records.*.ciphertext' => CryptoRules::envelope(self::MAX_RECORD),
-            'origen' => ['nullable', Rule::in(['formulario', 'pegado', 'archivo', 'edicion', 'movimiento', 'derechos'])],
+            'origen' => ['nullable', Rule::in(['formulario', 'pegado', 'archivo', 'edicion', 'movimiento', 'derechos', 'academia'])],
             'solicitud' => ['nullable', 'string', 'max:20', 'exists:data_requests,folio'],
         ]);
 

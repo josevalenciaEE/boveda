@@ -55,6 +55,9 @@ Route::get('/api/buzon/{sitio}', [\App\Http\Controllers\BuzonWebhookController::
 Route::get('/baja/{h}', [\App\Http\Controllers\BajaController::class, 'show'])->middleware(['signed', 'throttle:30,1'])->withoutMiddleware($sinSesion)->name('ventas.baja');
 Route::post('/baja/{h}', [\App\Http\Controllers\BajaController::class, 'confirm'])->middleware(['signed', 'throttle:30,1'])->withoutMiddleware($sinSesion)->name('ventas.baja.confirmar');
 Route::post('/api/buzon/{sitio}', [\App\Http\Controllers\BuzonWebhookController::class, 'receive'])->middleware('throttle:60,1')->withoutMiddleware($sinSesion)->name('buzon.webhook');
+// Academia Efecto Educativo: entrega los cambios de sus cuentas con su llave de conexión (config/academia.php)
+Route::get('/api/academia', [\App\Http\Controllers\AcademiaController::class, 'ping'])->middleware('throttle:30,1')->withoutMiddleware($sinSesion)->name('academia.ping');
+Route::post('/api/academia', [\App\Http\Controllers\AcademiaController::class, 'receive'])->middleware('throttle:60,1')->withoutMiddleware($sinSesion)->name('academia.recibir');
 
 // Acceso
 Route::middleware('throttle:30,1')->group(function () {
@@ -117,6 +120,11 @@ Route::middleware(['auth', 'activo'])->group(function () {
             Route::post('/{uuid}/exportada', [DataListController::class, 'exported'])->name('listas.exported');
             Route::post('/{uuid}/compartir', [DataListController::class, 'share'])->name('listas.share');
             Route::post('/{uuid}/revocar', [DataListController::class, 'revoke'])->name('listas.revoke');
+        });
+        // Cambios de la Academia que esperan incorporarse (solo la responsable de la integración)
+        Route::prefix('/api/academia')->middleware('throttle:60,1')->group(function () {
+            Route::get('/pendientes', [\App\Http\Controllers\AcademiaController::class, 'pending'])->name('academia.pendientes');
+            Route::post('/procesados', [\App\Http\Controllers\AcademiaController::class, 'processed'])->name('academia.procesados');
         });
         // Solicitudes de derechos del titular (Ley 21.719): cada persona revisa sus bases; los administradores gestionan
         Route::prefix('/api/solicitudes')->middleware('throttle:60,1')->group(function () {

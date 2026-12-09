@@ -117,6 +117,8 @@ final class AuditEvents
         'buzon.recibido' => ['Prospecto recibido en el buzón desde un sitio web', 'ventas', 'baja'],
         'buzon.asignado' => ['Prospecto del buzón asignado', 'ventas', 'baja'],
         'buzon.descartado' => ['Prospecto del buzón descartado', 'ventas', 'baja'],
+        'academia.recibido' => ['Cambios recibidos desde la Academia (cifrados al llegar)', 'datos', 'baja'],
+        'academia.incorporado' => ['Cambios de la Academia incorporados a las bases de datos', 'datos', 'baja'],
         'ventas.organizacion_abierta' => ['Base Leads abierta con la llave de la organización', 'ventas', 'alta'],
         'ventas.plantilla' => ['Plantilla de seguimiento al cliente editada', 'ventas', 'baja'],
         'ventas.seguimientos_programados' => ['Cola diaria de seguimientos al cliente armada', 'ventas', 'baja'],

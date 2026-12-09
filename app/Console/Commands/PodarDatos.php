@@ -40,6 +40,9 @@ class PodarDatos extends Command
             ->where(fn ($q) => $q->whereNotNull('asunto')->orWhereNotNull('cuerpo'))->toBase()->update(['asunto' => null, 'cuerpo' => null]);
         \App\Models\SalesFollowup::where('estado', '!=', 'pendiente')->where('updated_at', '<', now()->subDays(365))->delete();
 
+        // Academia: cambios que nadie incorporó en el plazo configurado (la Academia puede reenviarlos)
+        \App\Models\AcademiaInbox::where('created_at', '<', now()->subDays(config('academia.conservar_dias')))->delete();
+
         // Asistente de ayuda: preguntas sin respuesta (sin nombre) en el plazo configurado
         \App\Models\HelpQuestion::where('updated_at', '<', now()->subDays(config('ayuda.conservar_dias')))->delete();
 

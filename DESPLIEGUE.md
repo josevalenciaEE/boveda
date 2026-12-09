@@ -619,6 +619,31 @@ No requiere configuración: la migración carga el banco inicial (101 preguntas 
 6. **Versiones futuras**: si una actualización trae preguntas nuevas, `php artisan ayuda:banco` las agrega; con
    `--actualizar` también pone al día el texto de las del banco que nadie editó. Las editadas en ChatBot no se tocan.
 
+## 17. Academia Efecto Educativo → Bases de datos (1.10.0, opcional)
+
+La Academia (`efectoeducativoacademia.com`) envía cada hora sus fichas a la bóveda: cuentas, cursos con avance y
+certificado, logros y colegios. Llegan por `POST /api/academia` con una llave de conexión, la bóveda las **cifra al
+recibirlas** para la responsable y para la llave de la organización (como el webhook del Buzón) y el navegador de la
+responsable las incorpora a cuatro bases **Academia · Docentes | Cursos | Logros y certificados | Colegios** al abrir
+*Bases de datos*. Las crea solas la primera vez, no duplica filas y conserva lo que se agregue en la bóveda
+(comentarios, etiquetas).
+
+1. Aplica la migración de la versión (`php artisan migrate --force`, ver *Actualizar a una versión nueva*) y agrega
+   la pregunta nueva del asistente con `php artisan ayuda:banco`.
+2. **Responsable** (cuenta activa, con su llave de cifrado creada y el módulo *Bases de datos*):
+   ```bash
+   php artisan academia:conexion --responsable=correo@empresa.cl
+   ```
+3. **Llave de conexión** (se muestra una sola vez; en el `.env` queda solo su huella `ACADEMIA_TOKEN_HASH`):
+   ```bash
+   php artisan academia:conexion --token
+   ```
+   Copia el bloque que imprime en `academia-app/config.php` de la Academia (antes de `'depuracion'`).
+4. En la Academia: *Gestor → Servidor → Bóveda* → **Probar conexión** y **Sincronizar ahora**.
+5. Con la cuenta responsable abre *Bases de datos*: aparece "Incorporando datos de la Academia…" y luego las bases.
+6. `php artisan academia:conexion` (sin opciones) muestra el estado. Si cambias de responsable, usa en la Academia
+   **Reenviar todo**. Lo no incorporado se borra a los `ACADEMIA_CONSERVAR_DIAS` (90) con la poda diaria.
+
 ## Problemas frecuentes
 
 | Síntoma | Causa | Solución |

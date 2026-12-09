@@ -1,5 +1,18 @@
 # Historial de versiones
 
+## 1.10.0 — 2026-12-09 (Academia Efecto Educativo → Bases de datos)
+
+- **Conexión con la Academia**: `POST /api/academia` (llave Bearer, sin sesión) recibe cada hora las fichas de la
+  Academia y las cifra al llegar para la responsable y la llave de la organización (`academia_inbox`); `GET` prueba la
+  conexión. El servidor no guarda nada legible.
+- Al abrir **Bases de datos**, el navegador de la responsable incorpora lo recibido en cuatro bases: **Academia ·
+  Docentes** (datos de la cuenta, fecha de registro, último acceso, nivel, cursos, horas, certificados, insignias),
+  **Academia · Cursos** (estado, avance, inicio, término, certificado y verificación), **Academia · Logros y
+  certificados** y **Academia · Colegios**. Se crean solas, no duplican filas (uuid por clave), conservan comentarios y
+  etiquetas propios y borran lo eliminado en la Academia.
+- Comando `php artisan academia:conexion --responsable=correo --token`; poda de lo no incorporado a los 90 días;
+  eventos de auditoría `academia.recibido` y `academia.incorporado`.
+
 ## 1.9.1 — 2026-11-10 (instalador para cualquier empresa)
 
 - **Paquete de instalación completo** `boveda-instalador-v1.9.1.zip`: la aplicación con la interfaz ya compilada (no

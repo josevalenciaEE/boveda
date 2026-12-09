@@ -201,6 +201,19 @@ responsable sin acceso a la agenda abre solo la tarea que le asignaron.
 - Riesgo residual: quien controle el servidor podría servir un formulario alterado que no cifre (mismo límite que el
   resto de la bóveda web, ver §5).
 
+### Academia Efecto Educativo (bases de datos, 1.10.0)
+
+- Igual que el webhook del Buzón: los datos viajan legibles (TLS) desde el servidor de la Academia a
+  `POST /api/academia`, que los cifra al recibirlos (AES-256-GCM, AAD `academia:<uuid>`, llave sellada con RSA-OAEP
+  para la responsable y la organización) y no guarda la versión legible (`academia_inbox`). La Academia sí tiene esos
+  datos: es su origen.
+- La llave de conexión vive en el `config.php` de la Academia; en la bóveda solo su huella SHA-256
+  (`ACADEMIA_TOKEN_HASH`). Si se filtra, solo permite dejar sobres para la responsable; se renueva con
+  `academia:conexion --token`. Ruta sin sesión ni cookies, con límite de 30 por minuto y validación de forma y tamaño.
+- No viajan contraseñas, respuestas de evaluaciones, relatos ni fotos. Solo la responsable puede leer y vaciar la
+  bandeja (`/api/academia/pendientes|procesados`); al incorporarlos, el navegador cifra cada fila con la llave de la
+  base y la entrada se borra. Lo no incorporado se poda a los 90 días.
+
 ### Mercado Público (licitaciones de ChileCompra)
 
 - **No es de conocimiento cero, a propósito.** Las licitaciones son datos públicos y el servidor tiene que
