@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 1.10.2 — 2026-12-14
+
+- Academia: la responsable se busca por la huella del correo (`User::findByEmail`). El correo de las cuentas se guarda
+  cifrado, así que la búsqueda por la columna `email` nunca la encontraba: la Academia recibía 503 y
+  `academia:conexion --responsable` decía que la cuenta no existía.
+
 ## 1.10.1 — 2026-12-14 (revisión de la integración con la Academia)
 
 - `public/build` recompilado: la interfaz compilada del repositorio (la que usa el instalador) no incluía aún la

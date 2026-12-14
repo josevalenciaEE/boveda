@@ -28,7 +28,7 @@ class ConexionAcademia extends Command
     {
         $env = new EnvWriter(base_path('.env'));
         if ($correo = $this->option('responsable')) {
-            $u = User::whereRaw('LOWER(email) = ?', [mb_strtolower(trim($correo))])->first();
+            $u = User::findByEmail(mb_strtolower(trim($correo)));   // el correo está cifrado: se busca por su huella
             if (! $u || ! $u->isActive() || ! $u->public_key) {
                 warning('No hay una cuenta activa con ese correo (debe haber activado su cuenta en la Bóveda).');
 

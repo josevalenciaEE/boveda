@@ -149,9 +149,10 @@ class AcademiaController extends Controller
         if (! $email) {
             return null;
         }
-        $u = User::active()->whereNotNull('public_key')->whereRaw('LOWER(email) = ?', [$email])->first();
+        // el correo se guarda cifrado: se busca por su huella (EmailIndex), no por la columna email
+        $u = User::findByEmail($email);
 
-        return $u && $u->hasModule('listas') ? $u : null;
+        return $u && $u->isActive() && $u->public_key && $u->hasModule('listas') ? $u : null;
     }
 
     private function mustBeResponsable(Request $request): User
