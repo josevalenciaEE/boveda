@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 1.10.1 — 2026-12-14 (revisión de la integración con la Academia)
+
+- `public/build` recompilado: la interfaz compilada del repositorio (la que usa el instalador) no incluía aún la
+  incorporación de la Academia en *Bases de datos*.
+- Auditoría: los totales de `academia.incorporado` (creados, actualizados, eliminados) ya no se suman de más cuando
+  una vuelta se envía en varios lotes.
+
 ## 1.10.0 — 2026-12-09 (Academia Efecto Educativo → Bases de datos)
 
 - **Conexión con la Academia**: `POST /api/academia` (llave Bearer, sin sesión) recibe cada hora las fichas de la

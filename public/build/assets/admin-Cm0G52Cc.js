@@ -1,0 +1,1 @@
+import{c as r}from"./session-keys-D_Pjgc7n.js";import"./vault-crypto-BeUF6M3l.js";document.querySelectorAll("form[data-confirm]").forEach(e=>{e.addEventListener("submit",t=>{window.confirm(e.dataset.confirm)||t.preventDefault()})});document.querySelector("[data-logout]")?.addEventListener("submit",()=>r());

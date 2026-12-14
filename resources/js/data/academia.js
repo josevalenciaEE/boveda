@@ -119,6 +119,7 @@ export async function incorporarAcademia(deps) {
         const res = await api(cfg.academia.pendientes_url, { method: 'GET' });
         r.sinLlave = res.sin_llave ?? 0;
         if (!res.items?.length) break;
+        const antes = { creados: r.creados, actualizados: r.actualizados, eliminados: r.eliminados };
         avance(`Incorporando ${res.total.toLocaleString('es-CL')} cambios de la Academia…`);
 
         // 1) descifrar
@@ -199,7 +200,9 @@ export async function incorporarAcademia(deps) {
 
         // 3) borrar del servidor lo incorporado
         for (let i = 0; i < listos.length; i += 1000) {
-            await api(cfg.academia.procesados_url, { body: { uuids: listos.slice(i, i + 1000), creados: r.creados, actualizados: r.actualizados, eliminados: r.eliminados } });
+            // los totales de esta vuelta van una sola vez (en el primer lote), para que Auditoría no los sume dos veces
+            const totales = i === 0 ? { creados: r.creados - antes.creados, actualizados: r.actualizados - antes.actualizados, eliminados: r.eliminados - antes.eliminados } : {};
+            await api(cfg.academia.procesados_url, { body: { uuids: listos.slice(i, i + 1000), ...totales } });
         }
         r.incorporados += listos.length;
         if (!listos.length || res.items.length < 1000) break;
